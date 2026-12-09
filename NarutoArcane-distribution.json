@@ -1,0 +1,193 @@
+{
+  "version": "1.0.0",
+  "rss": "https://github.com/RedeArcaneNetwork/ArcaneLauncher/commits/main.atom",
+  "servers": [
+    {
+      "id": "naruto-arcane-1.7.10",
+      "name": "Naruto Arcane",
+      "description": "Servidor Naruto Arcane - Minecraft 1.7.10",
+      "icon": "https://github.com/RedeArcaneNetwork.png",
+      "version": "1.0.0",
+      "address": "51.222.255.229:10138",
+      "minecraftVersion": "1.7.10",
+      "mainServer": true,
+      "autoconnect": true,
+      "javaOptions": {
+        "supported": ">=8 <9",
+        "suggestedMajor": 8,
+        "ram": {
+          "minimum": 2048,
+          "recommended": 3072
+        }
+      },
+      "modules": [
+        {
+          "id": "net.minecraftforge:forge:1.7.10-10.13.4.1614-1.7.10",
+          "name": "Minecraft Forge 1.7.10-10.13.4.1614-1.7.10",
+          "type": "ForgeHosted",
+          "artifact": {
+            "size": 3018833,
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.7.10-10.13.4.1614-1.7.10/forge-1.7.10-10.13.4.1614-1.7.10-universal.jar"
+          },
+          "subModules": [
+            {
+              "id": "net.minecraft:launchwrapper:1.12",
+              "name": "LaunchWrapper",
+              "type": "Library",
+              "artifact": {
+                "size": 32999,
+                "url": "https://libraries.minecraft.net/net/minecraft/launchwrapper/1.12/launchwrapper-1.12.jar",
+                "MD5": "934b2d91c7c5be4a49577c9e6b40e8da"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-all:5.0.3",
+              "name": "ASM",
+              "type": "Library",
+              "artifact": {
+                "size": 241639,
+                "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-all/5.0.3/asm-all-5.0.3.jar",
+                "MD5": "c5cc4613bbdfba3ccf5f0ab85390d0b8"
+              }
+            },
+            {
+              "id": "com.typesafe.akka:akka-actor_2.11:2.3.3",
+              "name": "Akka Actor",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/com/typesafe/akka/akka-actor_2.11/2.3.3/akka-actor_2.11-2.3.3.jar"
+              }
+            },
+            {
+              "id": "com.typesafe:config:1.2.1",
+              "name": "Typesafe Config",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/com/typesafe/config/1.2.1/config-1.2.1.jar"
+              }
+            },
+            {
+              "id": "org.scala-lang:scala-actors-migration_2.11:1.1.0",
+              "name": "Scala Actors Migration",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.jar"
+              }
+            },
+            {
+              "id": "org.scala-lang:scala-compiler:2.11.1",
+              "name": "Scala Compiler",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/org/scala-lang/scala-compiler/2.11.1/scala-compiler-2.11.1.jar"
+              }
+            },
+            {
+              "id": "org.scala-lang.plugins:scala-continuations-library_2.11:1.0.2",
+              "name": "Scala Continuations Library",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/org/scala-lang/plugins/scala-continuations-library_2.11/1.0.2/scala-continuations-library_2.11-1.0.2.jar"
+              }
+            },
+            {
+              "id": "org.scala-lang.plugins:scala-continuations-plugin_2.11.1:1.0.2",
+              "name": "Scala Continuations Plugin",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/org/scala-lang/plugins/scala-continuations-plugin_2.11.1/1.0.2/scala-continuations-plugin_2.11.1-1.0.2.jar"
+              }
+            },
+            {
+              "id": "org.scala-lang:scala-library:2.11.1",
+              "name": "Scala Library",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.11.1/scala-library-2.11.1.jar"
+              }
+            },
+            {
+              "id": "org.scala-lang:scala-parser-combinators_2.11:1.0.1",
+              "name": "Scala Parser Combinators",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/org/scala-lang/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar"
+              }
+            },
+            {
+              "id": "org.scala-lang:scala-reflect:2.11.1",
+              "name": "Scala Reflect",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/org/scala-lang/scala-reflect/2.11.1/scala-reflect-2.11.1.jar"
+              }
+            },
+            {
+              "id": "org.scala-lang:scala-swing_2.11:1.0.1",
+              "name": "Scala Swing",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/org/scala-lang/scala-swing_2.11/1.0.1/scala-swing_2.11-1.0.1.jar"
+              }
+            },
+            {
+              "id": "org.scala-lang:scala-xml_2.11:1.0.2",
+              "name": "Scala XML",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/org/scala-lang/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar"
+              }
+            },
+            {
+              "id": "lzma:lzma:0.0.1",
+              "name": "LZMA",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/lzma/lzma/0.0.1/lzma-0.0.1.jar"
+              }
+            },
+            {
+              "id": "net.sf.jopt-simple:jopt-simple:4.5",
+              "name": "JOpt Simple",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/net/sf/jopt-simple/jopt-simple/4.5/jopt-simple-4.5.jar"
+              }
+            },
+            {
+              "id": "com.google.guava:guava:17.0",
+              "name": "Guava",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/com/google/guava/guava/17.0/guava-17.0.jar"
+              }
+            },
+            {
+              "id": "org.apache.commons:commons-lang3:3.3.2",
+              "name": "Apache Commons Lang",
+              "type": "Library",
+              "artifact": {
+                "size": 0,
+                "url": "https://repo1.maven.org/maven2/org/apache/commons/commons-lang3/3.3.2/commons-lang3-3.3.2.jar"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
